@@ -1,0 +1,20 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/Users/johnathanhorner/Desktop/mault-sa-demo/logs/.7a23e8432a041175770eedfa0506193e939f2595-audit.json",
+    "files": [
+        {
+            "date": 1774747492581,
+            "name": "/Users/johnathanhorner/Desktop/mault-sa-demo/logs/mcp-puppeteer-2026-03-28.log",
+            "hash": "08472e4a12db0040456ddb8d62bbbcfa11fed4ff173d9ab4a1b1c95a3f90e426"
+        },
+        {
+            "date": 1774836191992,
+            "name": "/Users/johnathanhorner/Desktop/mault-sa-demo/logs/mcp-puppeteer-2026-03-29.log",
+            "hash": "2fdf6bb26ceec2a34d33d0991aa4d77ea129d42ffb201e355b73d6f49b7f43f4"
+        }
+    ],
+    "hashType": "sha256"
+}
